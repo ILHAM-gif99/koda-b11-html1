@@ -11,3 +11,7 @@
  ```html
   <img>, <mark>, <center>, <p>, <footer>
  ```
+ Pembelajaran dan praktek css inline  
+ ```css
+  style="text-align: center font-size: 18px; font-family: 'Times New Roman', Times, serif;"
+ ```
